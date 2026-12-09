@@ -57,6 +57,6 @@ function X = dft_custom(x)
     n = 0:N-1;
     k = n';
     W = exp(-2j * pi * k * n / N);
-    X = (W * x.')';
+    X = (W * x.').';
 
 end

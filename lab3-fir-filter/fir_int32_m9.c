@@ -28,7 +28,7 @@ static void periodic_timer_callback(void *arg)
         sum += xbuff[i] * b[i];
     }
 
-    int32_t outValue = (int) (sum/10000);
+    int32_t outValue = (int) (sum/10000/16);
 
     dac_output_voltage(DAC_CHANNEL_1, outValue);
     gpio_set_level(GPIO_NUM_14, 0);
